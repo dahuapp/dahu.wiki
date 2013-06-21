@@ -76,6 +76,79 @@ The **_Clean build directory_** button removes that whole directory, once it has
 
 The **_Preview_** button launches the preview in the default browser, if the project has been successfully generated.
 
+### Manual edition of the dahu file ###
+
+Some features have not been implemented in the editor's GUI yet. However, they can be manually added to a presentation by directly editing (with your favourite text editor) the **_presentation.dahu_** file in the project directory. It's not a good choice to edit the generated file **_presentation.json_** because it will be erased every time you'll generate your presentation.
+
+***
+
+If you manually edit the dahu file, you need to follow these steps to view the result :
+* click on the _Reload project_ item in the _File_ menu (this will reload the dahu file including your modifications) ;
+* clean and generate your project (this will generate your project with your modifications, even if they won't be visible on the editor's preview).
+
+***
+
+The file is composed of two main parts :
+* metadata in the first part ;
+* slide information in the second part.
+
+We will focus on the second part : the slides. A slide is composed with :
+* objects, an object will be translated to a HTML block in the generated HTML file ;
+* actions, that will change the state of objects. They are associated to JavaScript methods, depending on their type.
+
+If you just want to add an action to an existing object (typically a mouse movement) you don't need to add an object. Just add a new action (take care of the order of the actions). At the moment, there are three types of actions. The list above references these three types with the parameters you need to specify for each of them, and their names :
+
+#### Appear ####
+
+```json
+{
+    "type": "appear",
+    "target": ID_OF_OBJECT,
+    "duration": DURATION_TIME_IN_MS,
+    "abs": ABSCISSA_IN_PERCENT,
+    "ord": ORDINATE_IN_PERCENT
+}
+```
+
+#### Disappear ####
+
+```json
+{
+    "type": "disappear",
+    "target": ID_OF_OBJECT,
+    "duration": DURATION_TIME_IN_MS,
+}
+```
+
+#### Move ####
+
+```json
+{
+    "type": "move",
+    "target": ID_OF_OBJECT,
+    "duration": DURATION_TIME_IN_MS,
+    "finalAbs": DESTINATION_ABS_IN_PERCENT,
+    "finalOrd": DESTINATION_ORD_IN_PERCENT
+}
+```
+
+If you want to add actions on objects that are not supported by the editor's interface at the moment (like tooltips), you just need to add an object of this type (it's the only extra-object type supported at the moment) :
+
+#### Tooltip ####
+
+```json
+{
+    "type": "tooltip",
+    "id": UNIQUE_ID (e.g. "s2-o3"),
+    "text": "This text will be displayed in the tooltip",
+    "color": BACKGROUND_COLOR
+}
+```
+
+Notice that in the generated part of the JSON, we use ids of that form : `"s" + SLIDE_ID + "-o" + OBJECT_ID`. You don't have the obligation to put such ids, but this may still be a good choice. Also notice that the background color is a CSS attribute, so you can put values like `blue`, `white` or `lightgray` but also values in RGB format like `#5F2A00`.
+
 ### Remarks ###
+
+When you manually add an object in the presentation file, it won't appear. You have to add an _appear_ action to make it visible.
 
 The **state bar** is the downest part of the application. It is used to show the state and informs the user when project are successfully built or changed. Don't forget to look at it !
