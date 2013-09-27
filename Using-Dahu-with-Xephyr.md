@@ -6,15 +6,17 @@ This page describes how to run a Dahu capture session, while running a session i
 
 # Set up
 
-## Launch Xephyr on a 800x600 screen:
+## Launch Xephyr on a 800x600 screen
 
 `Xephyr :2 -screen 800x600`
 
-## Run a desktop session within the nested window (replace `gnome-session` with your favorite desktop manager, e.g. `startkde`, ...):
+## Run a desktop session within the nested window
 
 `DISPLAY=:2 gnome-session`
 
-Alternative: run the session from a remote machine:
+(replace `gnome-session` with your favorite desktop manager, e.g. `startkde`, ...)
+
+Alternative: run the session from a remote machine
 
 `DISPLAY=:2 ssh -X $host gnome-session`
 
