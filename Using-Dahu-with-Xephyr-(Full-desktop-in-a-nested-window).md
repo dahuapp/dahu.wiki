@@ -52,3 +52,7 @@ If the default F7 key does not work in capture mode (because your window-manager
 </pre>
 
 I'd advise a key that normally does nothing: Dahu notices the keypress, but does not intercept it. So, for example, if you enter a letter here, then pressing the key will still insert the letter.
+
+# Edition
+
+Of course, since files were saved locally, you can later re-open the project from a Dahu instance outside Xephyr.
