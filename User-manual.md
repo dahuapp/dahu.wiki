@@ -64,11 +64,11 @@ Click on the **_red bin_** button to delete the selected screenshot.
 
 Then you can edit the mouse cursor on a current screenshot, on the right part of the application (currently being modified).
 
-You may adapt the size of the screenshots that will appear in the viewer, using our **_Settings_** dropdown menu. The **_Output image size_** button affords the user to set either the width or the height or even both of the output images. A non completed field will have the concerned size automatically resized.
+You may adapt the size of the screenshots that will appear in the viewer, using our **_Settings_** dropdown menu. The **_Output image size_** button affords the user to set either the width or the height or even both of the output images. A non completed field will have the images automatically resized.
 
 ### Building the project ###
 
-To make your presentation viewable, you will have to build your project : this part concerns the **_Generation_** dropdown menu.
+To make your presentation viewable, you will have to build your project : this part deals with the **_Generation_** dropdown menu.
 
 The **_Clean and generate_** button aims to create a new repository _build_ in the one of the project. It contains all the necessary files and information to view the presentation : the images are copied in a new _img_ repository including the mouse cursor, and an HTML file named presentation.html contains an instance of a viewer.
 
