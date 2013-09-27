@@ -14,6 +14,8 @@ For those who know Xnest, Xephyr is just a more modern replacement. My experienc
 
 ## Run a desktop session within the nested window
 
+Run this command, typically from a terminal outside the nested window (the session will be opened in the nested window, though)
+
 `DISPLAY=:2 gnome-session`
 
 (replace `gnome-session` with your favorite desktop manager, e.g. `startkde`, ...)
@@ -22,13 +24,17 @@ Alternative: run the session from a remote machine
 
 `DISPLAY=:2 ssh -X $host gnome-session`
 
-# Run Dahu, within the nested screen
+## Run Dahu, within the nested screen
 
 `DISPLAY=:2 dahu`
 
 (dahu being a script launching the Dahu editor)
 
+If the session to capture runs on a remote machine, then you can still run the Dahu editor on your local machine, it will display within the remote session, but save its files on your local machine.
+
 # Capturing
+
+Now, use the Dahu editor within the nested screen, as usual.
 
 If the default F7 key does not work in capture mode (because your window-manager caught it and did not transmit to Xephyr), you can add another capture key, currently only by patching the code :
 
