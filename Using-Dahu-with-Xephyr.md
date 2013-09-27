@@ -4,6 +4,8 @@ This page describes how to run a Dahu capture session, while running a session i
 
 * Your actual screen is very large, you want to run a capture on a smaller window. Then, Xephyr can fake a full-screen with any screen size.
 
+For those who know Xnest, Xephyr is just a more modern replacement. My experience is that launching a Gnome session in Xnest crashes Xnest, and it just works in Xephyr.
+
 # Set up
 
 ## Launch Xephyr on a 800x600 screen
@@ -25,3 +27,20 @@ Alternative: run the session from a remote machine
 `DISPLAY=:2 dahu`
 
 (dahu being a script launching the Dahu editor)
+
+# Capturing
+
+If the default F7 key does not work in capture mode (because your window-manager caught it and did not transmit to Xephyr), you can add another capture key, currently only by patching the code :
+
+<pre>
+--- a/editor/src/main/resources/io/dahuapp/editor/app/dahuapp.editor.js
++++ b/editor/src/main/resources/io/dahuapp/editor/app/dahuapp.editor.js
+@@ -602,6 +602,7 @@ var dahuapp = (function(dahuapp, $) {
+             var drivers = dahuapp.drivers;
+             switch (keyName.toLowerCase()) {
+                 case "f7":
++		case "back quote":
+                     var fileSystem = dahuapp.drivers.fileSystem;
+                     var sep = fileSystem.getSeparator();
+                     // creation of imgDir if it doesn't exist
+</pre>
