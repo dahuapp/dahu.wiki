@@ -45,8 +45,10 @@ If the default F7 key does not work in capture mode (because your window-manager
              var drivers = dahuapp.drivers;
              switch (keyName.toLowerCase()) {
                  case "f7":
-+		case "back quote":
++		case "f9":
                      var fileSystem = dahuapp.drivers.fileSystem;
                      var sep = fileSystem.getSeparator();
                      // creation of imgDir if it doesn't exist
 </pre>
+
+I'd advise a key that normally does nothing: Dahu notices the keypress, but does not intercept it. So, for example, if you enter a letter here, then pressing the key will still insert the letter.
