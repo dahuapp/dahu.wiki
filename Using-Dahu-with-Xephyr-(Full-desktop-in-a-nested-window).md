@@ -36,22 +36,19 @@ If the session to capture runs on a remote machine, then you can still run the D
 
 Now, use the Dahu editor within the nested screen, as usual.
 
-If the default F7 key does not work in capture mode (because your window-manager caught it and did not transmit to Xephyr), you can add another capture key, currently only by patching the code :
+If the default F7 key does not work in capture mode (because your window-manager caught it and did not transmit to Xephyr), you can change the default capture key through the GUI (menu "Settings") or creating a configuration file `~/.dahuapp/config.json`:
 
-<pre>
---- a/editor/src/main/resources/io/dahuapp/editor/app/dahuapp.editor.js
-+++ b/editor/src/main/resources/io/dahuapp/editor/app/dahuapp.editor.js
-@@ -602,6 +602,7 @@ var dahuapp = (function(dahuapp, $) {
-             var drivers = dahuapp.drivers;
-             switch (keyName.toLowerCase()) {
-                 case "f7":
-+		case "f9":
-                     var fileSystem = dahuapp.drivers.fileSystem;
-                     var sep = fileSystem.getSeparator();
-                     // creation of imgDir if it doesn't exist
-</pre>
+```json
+{
+    "captureKey": "F9"
+}
+```
 
 I'd advise a key that normally does nothing: Dahu notices the keypress, but does not intercept it. So, for example, if you enter a letter here, then pressing the key will still insert the letter.
+
+# Setting the presentation size
+
+Set the presentation size to the same as your Xephyr screen size (menu Settings, or at the top of presentation.dahu JSon file).
 
 # Edition
 
