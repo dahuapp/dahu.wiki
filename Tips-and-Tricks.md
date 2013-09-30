@@ -15,8 +15,7 @@ Tooltips can contain arbitrary HTML code, including links. For example:
  		   "type": "tooltip",
 		   "id": "s12-tip1",
 		   "text": "End of presentation.<br /><a href=\\"..\\">Back to summary</a>",
-		   "color": "#FFDDDD",
-		   "width": "240px"
+		   "color": "#FFDDDD"
                 }
 ```
 Don't forget to escape the double-quotes (`\"`).
@@ -24,11 +23,10 @@ Don't forget to escape the double-quotes (`\"`).
 # "Next" button in tooltip
 A "Next" button, like the one at the bottom of the presentation, can be inserted in a tooltip, like this:
 ```json
-{
+                {
  		   "type": "tooltip",
 		   "id": "s5-tip3",
 		   "text": "This is a button to continue: <button class=\\"next\\">Continue</button>",
-		   "color": "#FFFFDD",
-		   "width": "200px"
+		   "color": "#FFFFDD"
                 }
 ```
