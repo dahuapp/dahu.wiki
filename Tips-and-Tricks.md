@@ -1,0 +1,34 @@
+# Mouse animation after new background
+
+By default, Dahu generates the mouse animation before the new background. This works well if you click before taking a screenshot (e.g. click to open a menu, and take the screenshot with the menu open). Sometimes, you want the opposite.
+
+Edit the presentation.dahu file:
+* In the "action" part, swap the `"type": "move"` and the `"type": "appear",` actions
+* Make sure you didn't mess up the comma (comma between actions, but comma after the last one)
+* Swap the `"trigger"` fields: the first should be `"onClick"` and the second `"afterPrevious"`
+
+# Add links in the tooltip
+Tooltips can contain arbitrary HTML code, including links. For example:
+
+```json
+		{
+ 		   "type": "tooltip",
+		   "id": "s12-tip1",
+		   "text": "End of presentation.<br /><a href=\\"..\\">Back to summary</a>",
+		   "color": "#FFDDDD",
+		   "width": "240px"
+                }
+```
+Don't forget to escape the double-quotes (`\"`).
+
+# "Next" button in tooltip
+A "Next" button, like the one at the bottom of the presentation, can be inserted in a tooltip, like this:
+```json
+{
+ 		   "type": "tooltip",
+		   "id": "s5-tip3",
+		   "text": "This is a button to continue: <button class=\\"next\\">Continue</button>",
+		   "color": "#FFFFDD",
+		   "width": "200px"
+                }
+```
