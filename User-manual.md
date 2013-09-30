@@ -141,11 +141,16 @@ If you want to add actions on objects that are not supported by the editor's int
     "type": "tooltip",
     "id": UNIQUE_ID (e.g. "s2-o3"),
     "text": "This text will be displayed in the tooltip",
-    "color": BACKGROUND_COLOR
+    "color": "<BACKGROUND_COLOR>",
+    "width": "<width>px"
 }
 ```
 
 Notice that in the generated part of the JSON, we use ids of that form : `"s" + SLIDE_ID + "-o" + OBJECT_ID`. You don't have the obligation to put such ids, but this may still be a good choice. Also notice that the background color is a CSS attribute, so you can put values like `blue`, `white` or `lightgray` but also values in RGB format like `#5F2A00`.
+
+### Tips and Tricks ###
+
+A few tips to get your JSon file right: [[Tips and Tricks]].
 
 ### Remarks ###
 
