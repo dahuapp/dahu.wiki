@@ -1,4 +1,8 @@
 # Tweaking presentation.dahu
+## Finding the right slide
+
+When playing the animation from a browser, you can right-click -> view image on the presentation. The name of the current background will appear in the URL bar of your browser. You can search for this name in your text editor to find which slide corresponds to this background image.
+
 ## Mouse animation after new background
 
 By default, Dahu generates the mouse animation before the new background. This works well if you click before taking a screenshot (e.g. click to open a menu, and take the screenshot with the menu open). Sometimes, you want the opposite.
