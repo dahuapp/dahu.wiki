@@ -44,3 +44,7 @@ To run the preview with chrome, run chrome with `--allow-file-access-from-files`
 
 ## The project doesn't load
 Currently, if the JSon file contains a syntax error, the project fails to load. See the error trace on the output of Dahu (on a terminal or ~/.xsession-error)
+
+# Capturing remote sessions
+
+See [[Using Dahu with Xephyr (Full desktop in a nested window)]]
