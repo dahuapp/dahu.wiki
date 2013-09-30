@@ -2,8 +2,8 @@
 
 ### Installing DahuApp ###
 
-Some setups are necessary, prior to utilisation. 
-In this part, you will be explained how to install the application on your personnal computer, until its execution.
+Some setup is necessary, prior to utilization. 
+In this part, you will be explained how to install the application on your personal computer, until its execution.
 
 First of all, you will have to download the following git repository : [Dahu.git](https://github.com/dahuapp/Dahu.git). 
 
@@ -26,7 +26,7 @@ Finally, a simple `gradle run` in the repository will start the DahuApp applicat
 
 ### Creating a new project / Loading a project ###
 
-Once the appication has been launched, a project directory has to be chosen (one project per directory).
+Once the application has been launched, a project directory has to be chosen (one project per directory).
 The whole application will be frozen until that directory has been specified. To do that, select the **_File_** dropdown menu. There, you will be able to create a **_New project_** or to **_Open project_** already existing and finally, to **_Exit_** the application.
 Choosing to create a project or to open an existing one, you will have to write in a prompt, the absolute path of your project repository.
 
@@ -78,7 +78,7 @@ The **_Preview_** button launches the preview in the default browser, if the pro
 
 ### Manual edition of the dahu file ###
 
-Some features have not been implemented in the editor's GUI yet. However, they can be manually added to a presentation by directly editing (with your favourite text editor) the **_presentation.dahu_** file in the project directory. It's not a good choice to edit the generated file **_presentation.json_** because it will be erased every time you'll generate your presentation.
+Some features have not been implemented in the editor's GUI yet. However, they can be manually added to a presentation by directly editing (with your favorite text editor) the **_presentation.dahu_** file in the project directory. It's not a good choice to edit the generated file **_presentation.json_** because it will be erased every time you'll generate your presentation.
 
 ***
 
@@ -151,4 +151,4 @@ Notice that in the generated part of the JSON, we use ids of that form : `"s" + 
 
 When you manually add an object in the presentation file, it won't appear. You have to add an _appear_ action to make it visible.
 
-The **state bar** is the downest part of the application. It is used to show the state and informs the user when project are successfully built or changed. Don't forget to look at it !
+The **state bar** is the bottom part of the application. It is used to show the state and informs the user when project are successfully built or changed. Don't forget to look at it!
