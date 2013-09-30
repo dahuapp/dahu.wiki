@@ -1,3 +1,3 @@
 Welcome to the Dahu wiki!
 
-To run the preview with chrome, run chrome with `--allow-file-access-from-files` option
+If you don't know where to go, you probably want to read the [[User manual]].
