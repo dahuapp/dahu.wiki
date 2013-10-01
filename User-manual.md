@@ -148,6 +148,27 @@ If you want to add actions on objects that are not supported by the editor's int
 
 Notice that in the generated part of the JSON, we use ids of that form : `"s" + SLIDE_ID + "-o" + OBJECT_ID`. You don't have the obligation to put such ids, but this may still be a good choice. Also notice that the background color is a CSS attribute, so you can put values like `blue`, `white` or `lightgray` but also values in RGB format like `#5F2A00`.
 
+### Anchors ###
+
+If you want to add a link, not to the beginning of your dahu presentation, but to the middle or anywhere else, a feature allows that. When you specify the link to your presentation, just add as an anchor the id of the action which is the **first one to be executed**. This information can be found by opening the **_presentation.dahu_** file of your project (in the project directory) with a text editor.
+
+For example, in your dahu project file, if you have an **action** like this:
+
+```json
+{
+    "id": 2,
+    ...
+}
+```
+
+and that you want to set this action as the first one (that means that every action defined before will be done when the presentation begins for the viewer), just publish this link:
+
+```html
+www.fabuloussite.com/fabulouspresentation.html#2
+```
+
+Of course doing this doesn't disallow you to simply publish the link without any anchor somewhere else. In this case the presentation will begin before the first action.
+
 ### Tips and Tricks ###
 
 A few tips to get your JSon file right: [[Tips and Tricks]].
