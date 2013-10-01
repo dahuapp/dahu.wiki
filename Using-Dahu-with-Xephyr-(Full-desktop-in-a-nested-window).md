@@ -36,7 +36,7 @@ If the session to capture runs on a remote machine, then you can still run the D
 
 Now, use the Dahu editor within the nested screen, as usual.
 
-If the default F7 key does not work in capture mode (because your window-manager caught it and did not transmit to Xephyr), you can change the default capture key through the GUI (menu "Settings") or creating a configuration file `~/.dahuapp/config.json`:
+If the default F7 key does not work in capture mode (because your window-manager caught it and did not transmit to Xephyr), you can change the default capture key through the GUI (menu "Settings") or creating a configuration file `~/.config/dahu/config.json`:
 
 ```json
 {
