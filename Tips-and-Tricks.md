@@ -35,6 +35,15 @@ A "Next" button, like the one at the bottom of the presentation, can be inserted
 		   "color": "#FFFFDD"
                 }
 ```
+## Adding actions
+
+Due to the anchor system, each action must have a very unique id. So if you add any action you have to take care that the ID you give to it is unique. There are mainly two solutions:
+* Choose an ID for your action that is not a number. Indeed, the automatic ID system only give numbers as identifiers. This way, you are sure that an automatic ID will not override yours. Of course, you have to take care that your ID is still unique.
+* Just act as the ID attribution system: you give to the new action the ID specified in the metadata (normally in the top of the file) as 'nextUniqueId' and you increment this value. This way you are sure that your ID will be unique.
+
+None of these solutions are better than the other, it's your choice.
+
+Of course, if you want to highlight an action, you can replace its ID for one of your choice, for example a more explicit string. If you want to, you can use the ID of an object as an action ID, there will be no conflict about that.
 
 # Issues and workarounds
 ## Preview does not work with Chromium
