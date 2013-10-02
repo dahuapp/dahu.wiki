@@ -156,7 +156,7 @@ For example, in your dahu project file, if you have an **action** like this:
 
 ```json
 {
-    "id": 2,
+    "id": "2",
     ...
 }
 ```
@@ -164,7 +164,7 @@ For example, in your dahu project file, if you have an **action** like this:
 and that you want to set this action as the first one (that means that every action defined before will be done when the presentation begins for the viewer), just publish this link:
 
 ```html
-www.fabuloussite.com/fabulouspresentation.html#2
+www.example.com/fabulouspresentation/#2
 ```
 
 Of course doing this doesn't disallow you to simply publish the link without any anchor somewhere else. In this case the presentation will begin before the first action.
