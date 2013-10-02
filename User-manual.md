@@ -148,6 +148,41 @@ If you want to add actions on objects that are not supported by the editor's int
 
 Notice that in the generated part of the JSON, we use ids of that form : `"s" + SLIDE_ID + "-o" + OBJECT_ID`. You don't have the obligation to put such ids, but this may still be a good choice. Also notice that the background color is a CSS attribute, so you can put values like `blue`, `white` or `lightgray` but also values in RGB format like `#5F2A00`.
 
+#### Delays ####
+
+When using the **afterPrevious** trigger, it makes sense to have a short pause between actions. Dahu provides two ways to do this:
+
+* Using the **delayAfter** field of actions. This field gives a delay, in miliseconds, that will be inserted after the action. If unspecified, a delay of 200 ms will be inserted by default. For example, to show a new image, and add a tooltip after 500 ms, use this:
+
+```json
+                {
+                    "type": "appear",
+                    "target": "s9-o0",
+                    "trigger": "afterPrevious",
+                    "abs": 0,
+                    "ord": 0,
+                    "duration": 0,
+		    "delayAfter": 500
+                },
+                {
+                    "type": "appear",
+                    "target": "s12-tip1",
+                    "trigger": "afterPrevious",
+                    "abs": 0.4,
+                    "ord": 0.45,
+                    "speed": 0.8
+                }
+```
+* Using the "delay" action explicitly:
+
+```json
+                 {
+                    "type": "delay",
+                    "trigger": "afterPrevious",
+                    "duration": 200
+                 },
+```
+
 ### Anchors ###
 
 If you want to add a link, not to the beginning of your dahu presentation, but to the middle or anywhere else, a feature allows that. When you specify the link to your presentation, just add as an anchor the id of the action which is the **first one to be executed**. This information can be found by opening the **_presentation.dahu_** file of your project (in the project directory) with a text editor.
