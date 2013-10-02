@@ -162,7 +162,7 @@ When using the **afterPrevious** trigger, it makes sense to have a short pause b
                     "abs": 0,
                     "ord": 0,
                     "duration": 0,
-		    "delayAfter": 500
+                    "delayAfter": 500
                 },
                 {
                     "type": "appear",
