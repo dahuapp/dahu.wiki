@@ -170,9 +170,10 @@ When using the **afterPrevious** trigger, it makes sense to have a short pause b
                     "trigger": "afterPrevious",
                     "abs": 0.4,
                     "ord": 0.45,
-                    "speed": 0.8
+                    "duration": 400
                 }
 ```
+
 * Using the "delay" action explicitly:
 
 ```json
