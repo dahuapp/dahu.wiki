@@ -46,13 +46,9 @@ None of these solutions are better than the other, it's your choice.
 Of course, if you want to highlight an action, you can replace its ID for one of your choice, for example a more explicit string. If you want to, you can use the ID of an object as an action ID, there will be no conflict about that.
 
 # Issues and workarounds
-## Preview does not work with Chromium
-To run the preview with chrome, run chrome with `--allow-file-access-from-files` option.
-
-(The presentation will work without this when ran from an HTTP server)
 
 ## The project doesn't load
-Currently, if the JSon file contains a syntax error, the project fails to load. See the error trace on the output of Dahu (on a terminal or ~/.xsession-error)
+Currently, if the JSon file contains a syntax error, the project fails to load. It should provide an error message in a popup, but the error trace on the output of Dahu may help too (on a terminal or ~/.xsession-error)
 
 # Capturing remote sessions
 
