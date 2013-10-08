@@ -23,7 +23,7 @@ Tooltips can contain arbitrary HTML code, including links. For example:
 		   "color": "#FFDDDD"
                 }
 ```
-Don't forget to escape the double-quotes (`\"`).
+Don't forget to escape the double-quotes (`\"`). If the link leaves the presentation, you may want to add `target="_top"`, in case the presentation is called from an `iframe`.
 
 ## "Next" button in tooltip
 A "Next" button, like the one at the bottom of the presentation, can be inserted in a tooltip, like this:
