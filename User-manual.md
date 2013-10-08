@@ -7,7 +7,7 @@ In this part, you will be explained how to install the application on your perso
 
 First of all, you will have to download the following git repository : [Dahu.git](https://github.com/dahuapp/Dahu.git). 
 
-Our project is based on java-7-oracle virtual machine. That means that you will have to remove your previous java VM, and download and install this last one.
+Our project is based on java-7-oracle virtual machine. If you have Java 6 or earlier installed on your machine, this means that you will have to remove your previous java VM, and download and install this last one.
 
 Using an Unix environment, you need to set the `JAVA_HOME` and `CLASSPATH` in your bashrc :
 
