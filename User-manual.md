@@ -205,6 +205,31 @@ www.example.com/fabulouspresentation/#2
 
 Of course doing this doesn't disallow you to simply publish the link without any anchor somewhere else. In this case the presentation will begin before the first action.
 
+### Autoplay ###
+
+By default, the user of the presentation has to use the "Next" button to run the presentation. It is possible to make the presentation less interactive by adding GET parameters to the URL of the presentation. For example, to have a completely automatic presentation, link to (or enter the URL manually):
+
+```
+www.example.com/dahu/?auto
+```
+If the default delays do not suit you, you can provide a delay in millisecond like this:
+
+```
+www.example.com/dahu/?auto=500
+```
+With this, the presentation starts half a second after being loaded, and the pauses when the user is normally expected to click "Next" are also half a second. You can control more finely the automatic mode using 3 parameters:
+
+* autoplay: If set to 'true' or to a number (N), then simulate a click on "Next" after N milliseconds in a presentation pause.
+* autoptart: If set to 'true' or to a number (N), then simulate a click on "Next" N milliseconds after the presentation loads.
+* autopoop: If set to 'true' or to a number (N), then restart the presentation N milliseconds after the presentation terminates.
+
+In all cases, N defaults to 5000. For example, you may link to
+```
+www.example.com/dahu/?autoplay=500&autoloop&autostart=10000
+```
+to start the presentation after 10 seconds, run it with pauses of 500 milliseconds, and loop back to start at the end of presentation (keeping the default delay).
+
+
 ### Tips and Tricks ###
 
 A few tips to get your JSon file right: [[Tips and Tricks]].
