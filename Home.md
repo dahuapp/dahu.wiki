@@ -1,4 +1,6 @@
-Welcome to the Dahu wiki! You're encouraged to contribute—simply start writing! Feel free to add anything you want to this wiki, as long as it is relevant to Dahu.
+Welcome to the Dahu wiki! 
+
+You're encouraged to contribute—simply start writing! Feel free to add anything you want to this wiki, as long as it is relevant to Dahu.
 
 Releases
 --------
