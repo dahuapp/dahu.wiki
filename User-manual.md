@@ -221,7 +221,7 @@ With this, the presentation starts half a second after being loaded, and the pau
 
 * autoplay: If set to 'true' or to a number (N), then simulate a click on "Next" after N milliseconds in a presentation pause.
 * autoptart: If set to 'true' or to a number (N), then simulate a click on "Next" N milliseconds after the presentation loads.
-* autopoop: If set to 'true' or to a number (N), then restart the presentation N milliseconds after the presentation terminates.
+* autoloop: If set to 'true' or to a number (N), then restart the presentation N milliseconds after the presentation terminates.
 
 In all cases, N defaults to 5000. For example, you may link to
 ```
