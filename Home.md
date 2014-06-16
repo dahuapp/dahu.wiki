@@ -11,6 +11,10 @@ Releases
   * [[0.4 Development]] - **next**
   * [[0.3 Development]] - **released**
 
+Current development
+-------------------
+* alpha : [[0.4]] - **next**
+
 Help
 ----
 
