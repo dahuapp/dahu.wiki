@@ -7,21 +7,21 @@ In this part, you will be explained how to install the application on your perso
 
 First of all, you will have to download the following git repository : [Dahu.git](https://github.com/dahuapp/Dahu.git). 
 
-Our project is based on java-7-oracle virtual machine. If you have Java 6 or earlier installed on your machine, this means that you will have to remove your previous java VM, and download and install this last one.
+Our project is based on java-8-oracle virtual machine. If you have Java 7 or earlier installed on your machine, this means that you will have to remove your previous java VM, and download and install this last one.
 
 Using an Unix environment, you need to set the `JAVA_HOME` and `CLASSPATH` in your bashrc :
 
 ```bash
-export CLASSPATH="$CLASSPATH:/usr/lib/jvm/java-7-oracle/jre/lib/jfxrt.jar"
+export CLASSPATH="$CLASSPATH:/usr/lib/jvm/java-8-oracle/jre/lib/jfxrt.jar"
 
-export JAVA_HOME="/usr/lib/jvm/java-7-oracle" 
-export JAVAFX_HOME="/usr/lib/jvm/java-7-oracle"
-export JFXRT_HOME="/usr/lib/jvm/java-7-oracle"
+export JAVA_HOME="/usr/lib/jvm/java-8-oracle" 
+export JAVAFX_HOME="/usr/lib/jvm/java-8-oracle"
+export JFXRT_HOME="/usr/lib/jvm/java-8-oracle"
 ```
  
 Then, we use the Gradle automation to build our project. So as you could have understood it, you will have to install it if you wish to launch the application.
 
-Finally, a simple `gradle run` in the repository will start the DahuApp application.
+Finally, a simple `gradle run` in the editor repository will start the DahuApp application.
 
 
 ### Creating a new project / Loading a project ###
@@ -65,6 +65,8 @@ Click on the **_red bin_** button to delete the selected screenshot.
 Then you can edit the mouse cursor on a current screenshot, on the right part of the application (currently being modified).
 
 You may adapt the size of the screenshots that will appear in the viewer, using our **_Settings_** dropdown menu. The **_Output image size_** button affords the user to set either the width or the height or even both of the output images. A non completed field will have the images automatically resized.
+
+You can also create a new tooltip and move it as you want on the current screenshot.
 
 ### Building the project ###
 
@@ -131,8 +133,7 @@ If you just want to add an action to an existing object (typically a mouse movem
     "finalOrd": DESTINATION_ORD_IN_PERCENT
 }
 ```
-
-If you want to add actions on objects that are not supported by the editor's interface at the moment (like tooltips), you just need to add an object of this type (it's the only extra-object type supported at the moment) :
+You can also add tooltips :
 
 #### Tooltip ####
 
