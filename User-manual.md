@@ -66,7 +66,10 @@ Then you can edit the mouse cursor on a current screenshot, on the right part of
 
 You may adapt the size of the screenshots that will appear in the viewer, using our **_Settings_** dropdown menu. The **_Output image size_** button affords the user to set either the width or the height or even both of the output images. A non completed field will have the images automatically resized.
 
-You can also create a new tooltip and move it as you want on the current screenshot.
+You can also create a new tooltip and move it as you want on the current 
+
+You can choose if you want your slide to be printed on a click or after the previous one by selecting it into the toolbar.
+You may also want to change the tooltips events, into the tooltip popup by changing the value from afterPrevious to onClick.
 
 ### Building the project ###
 
