@@ -45,6 +45,10 @@ None of these solutions are better than the other, it's your choice.
 
 Of course, if you want to highlight an action, you can replace its ID for one of your choice, for example a more explicit string. If you want to, you can use the ID of an object as an action ID, there will be no conflict about that.
 
+## Adding images in tooltips
+You can add html code into tooltips, so you can add images into your tooltips just by placing them in the img/ folder into your presentation folder, and add this code in the tooltip :
+```<img src="img/image.png" width="50" height="50">```
+
 # Issues and workarounds
 
 ## The project doesn't load
