@@ -3,12 +3,11 @@
 ## Pre-requisites
 
 * Install Java >= 8 (oracle) on your system.
-* Install nodejs on your sysem: http://nodejs.org/
+* Install [nodejs](http://nodejs.org/) on your system.
 * Make sure npm (provided with nodejs) is in your $PATH, and check the installation directory (`npm bin -g`, if needed change it with `npm config set prefix <path>`)
-* Install grunt and bower:
-`npm install -g grunt-cli bower`
-* Check that the `grunt` and `bower` command work (e.g. `bower --version`, `grunt --version`)
-* Install ruby and ruby-compass (`aptitude install ruby-compass` on Debian, also possible using `gem`)
+* Install [grunt-cli](https://github.com/gruntjs/grunt-cli): `npm install -g grunt-cli`
+* Check that the `grunt` command works (e.g. `grunt --version`)
+* Install [compass](http://compass-style.org) (see http://compass-style.org/install/). Compass requires Ruby so you will have to install ruby first (On Debian you can install compass as follow `aptitude install ruby-compass`)
 
 ## Download Dahu
 
