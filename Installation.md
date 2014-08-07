@@ -8,6 +8,7 @@
 * Install grunt and bower:
 `npm install -g grunt-cli bower`
 * Check that the `grunt` and `bower` command work (e.g. `bower --version`, `grunt --version`)
+* Install ruby and ruby-compass (`aptitude install ruby-compass` on Debian, also possible using `gem`)
 
 ## Download Dahu
 
@@ -19,5 +20,5 @@ cd dahu-next
 ## Run
 
 ```
-./gradlew run
+./gradlew :dahu:editor:run
 ```
