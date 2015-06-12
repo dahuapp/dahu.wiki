@@ -81,7 +81,7 @@ The **_Clean build directory_** button removes that whole directory, once it has
 
 The **_Preview_** button launches the preview in the default browser, if the project has been successfully generated.
 
-### Manual edition of the dahu file ###
+### Manual editing of the dahu file ###
 
 Some features have not been implemented in the editor's GUI yet. However, they can be manually added to a presentation by directly editing (with your favorite text editor) the **_presentation.dahu_** file in the project directory. It's not a good choice to edit the generated file **_presentation.json_** because it will be erased every time you'll generate your presentation.
 
